@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pydantic
+requests
+streamlit
+sqlite3  # optional, if needed
